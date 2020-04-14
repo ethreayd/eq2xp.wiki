@@ -2,7 +2,7 @@ All functions described here are available in the tools.iss file.
 
 All scripts that used tools.iss must include this header :
 
-`
+```
 #define AUTORUN "num lock"
 #define CENTER p
 #define MOVEFORWARD w
@@ -21,5 +21,5 @@ All scripts that used tools.iss must include this header :
 #define JUMP Space
 
 #include "${LavishScript.HomeDirectory}/Scripts/EQ2Ethreayd/tools.iss"
-`
+```
 
