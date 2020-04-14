@@ -23,7 +23,7 @@ All scripts that used tools.iss must include this header :
 #include "${LavishScript.HomeDirectory}/Scripts/EQ2Ethreayd/tools.iss"
 ```
 
-### function 2DNav(float X, float Z, bool IgnoreFight, bool ForceWalk, int Precision, bool IgnoreStuck)
+### function [2DNav](2DNav)(float X, float Z, bool IgnoreFight, bool ForceWalk, int Precision, bool IgnoreStuck)
 ### function 3DNav(float X, float Y, float Z, int Precision, bool Swim)
 ### function Abs(float A)
 ### function AcceptReward_(bool AcceptAll)
