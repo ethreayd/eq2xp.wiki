@@ -1,5 +1,8 @@
 function 2DNav(float X, float Z, bool IgnoreFight, bool ForceWalk, int Precision, bool IgnoreStuck)
 
+### When to use it ?
+
+Never, you should use DMove instead
 
 ### Arguments
 * float X : X coordinates of location to go to
